@@ -49,3 +49,34 @@ cepta create <project-name>
 When naming projects, your names cannot contain spaces or capital letters. A name like `MyEpicProject` would turn into `myepicproject` and `This Is A Cool Project` would become `this`.
 
 When creating a project, the default files will be copied into your directory and the npm packages will be installed.
+
+## Help
+
+You can run the following command to get the latest command help.
+
+```bash
+cepta help
+```
+
+```bash
+Usage: cepta <command> <options>
+Commands:
+  create, c: Create a new project
+    Options:
+      <project name>: The name of the project
+    Examples:
+      cepta create banking-app-project
+      cepta c silly-game-project
+  version, v: Check the version of cepta
+    Examples:
+      cepta version
+      cepta v
+  help, h: Show this help message
+    Examples:
+      cepta help
+      cepta h
+  update, u: Update cepta
+    Examples:
+      cepta update
+      cepta u
+```
