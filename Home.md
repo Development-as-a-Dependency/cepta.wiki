@@ -1,7 +1,7 @@
 # Getting Started
 ## Install
 
-To install Cepta and to be used everywhere, install Cepta with NPM as a global dependency with the `-g` tag.
+To install CEPTA and to be used everywhere, install CEPTA with NPM as a global dependency with the `-g` tag.
 
 ```bash
 npm install -g cepta
@@ -9,7 +9,7 @@ npm install -g cepta
 
 ## Updating
 
-We are developing an automatic update reminder system and an automatic update system, but for now to update Cepta we recommend you run the following command to install the latest version.
+We are developing an automatic update reminder system and an automatic update system, but for now to update CEPTA we recommend you run the following command to install the latest version.
 
 ```bash
 cepta update
@@ -17,7 +17,7 @@ cepta update
 
 This will get the latest version from NPM and will be used on your system.
 
-Alternatively, you can use NPM to update Cepta the same way you installed it.
+Alternatively, you can use NPM to update CEPTA the same way you installed it.
 
 ```bash
 npm i -g cepta
@@ -35,7 +35,7 @@ If both numbers match up, you are all good! If they don't, you may want to run `
 
 ## Usage
 
-To use Cepta, simply follow the following syntax.
+To use CEPTA, simply follow the following syntax.
 
 ```bash
 cepta create <project-name>
@@ -43,6 +43,9 @@ cepta create <project-name>
 
 - **create** is the first argument and tells the tool to create a new project in your current direcotry.
 - **<project-name>** is a required argument which is the name used in the package.json. Names cannot contain spaces or upper case letters.
+
+> [!TIP]
+> After version 3.0.0, you no longer need to specify the `create` sub-method, as the pure `cepta` command will lead to an interactive CLI which will guide you through the process of creating the application
 
 ### Naming Projects
 
